@@ -1,0 +1,12 @@
+--- convert_hf_to_gguf.py	2026-04-16 08:28:14.164533733 +0200
++++ convert_hf_to_gguf.py	2026-12-01 07:55:48.589715585 +0100
+@@ -1540,6 +1540,9 @@
+             # ref: https://huggingface.co/codefuse-ai/F2LLM-v2-4B
+             res = "f2llmv2"
+ 
++        if chkhsh == "7f0463bbb5a33ce3e20983eff074bf0ae17c91561b5eefbc634c0d788fbad328":
++            # ref: https://huggingface.co/baidu/Unlimited-SVG (DeepSeek-OCR tokenizer, same pre-tokenizer regexes as deepseek-v3)
++            res = "deepseek-v3"
+         if res is None:
+             logger.warning("\n")
+             logger.warning("**************************************************************************************")
